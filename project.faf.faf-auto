@@ -1,0 +1,41 @@
+faf_version: "3.0"
+project:
+  name: grok-build-plugin-faf
+  goal: Auto-discovers `project.faf`, scores it with ZEPH, and makes it the single source of truth inside Grok Build sessions.
+  main_language: Unknown
+  type: library  # found: no classifying signals — fallback
+stack:
+  frontend: slotignored
+  css_framework: slotignored
+  ui_library: slotignored
+  state_management: slotignored
+  backend: slotignored
+  api_type: slotignored
+  runtime: slotignored
+  database: slotignored
+  connection: slotignored
+  hosting: ""
+  build: ""
+  cicd: ""
+  monorepo_tool: slotignored
+  package_manager: slotignored
+  workspaces: slotignored
+  admin: slotignored
+  cache: slotignored
+  search: slotignored
+  storage: slotignored
+human_context:
+  who: ""
+  what: Auto-discovers project.faf, scores it with ZEPH, and makes it the single source of truth inside Grok Build sessions.
+  why: ""
+  where: ""
+  when: ""
+  how: ""
+monorepo:
+  packages_count: slotignored
+  build_orchestrator: slotignored
+  versioning_strategy: slotignored
+  shared_configs: slotignored
+  remote_cache: slotignored
+key_files:
+  - README.md
