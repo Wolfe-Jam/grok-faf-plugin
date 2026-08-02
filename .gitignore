@@ -1,3 +1,6 @@
 .DS_Store
 *.log
-/tmp/
+project.faf.faf-auto
+project.faf.hand-authored
+project.faf.hand-backup-*
+project.faf.*-backup-*
