@@ -49,6 +49,12 @@ cd /path/to/grok-faf-plugin
 # /faf:faf-score
 ```
 
+## Citation
+
+> Wolfe, J. (2025). *Format-Driven AI Context Architecture: The .faf Standard for Persistent Project Understanding*. Zenodo. https://doi.org/10.5281/zenodo.18251362
+
+> Wolfe, J. (2026). *Why Agents Need a Passport: .fafa — Portable Identity for the Agentic Era*. Zenodo. https://doi.org/10.5281/zenodo.21951641
+
 ## License
 
 MIT — FAF Foundation
